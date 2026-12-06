@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --bg-orange: #ee5a0b;
+  --bg-orange-dark: #d94e04;
+  --ink-black: #111111;
+  --ink-surface: #181818;
+  --ink-elevated: #222222;
+  --ink-white: #ffffff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #ee5a0b;
+    color: #111111;
+    font-family: var(--font-noto-thai), var(--font-space-grotesk), system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.font-flames {
+  font-family: var(--font-flames), var(--font-space-grotesk), var(--font-noto-thai), sans-serif;
+}
+
+/* Subtle matte paper feel without synthetic grid lines */
+.bg-matte-orange {
+  background: linear-gradient(180deg, #f25f0c 0%, #ea5507 55%, #df4d04 100%);
+}
+
+/* Custom scrollbar aligned with Orange / Black / White palette */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ee5a0b;
+  border: 2px solid #111111;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff772e;
+}
